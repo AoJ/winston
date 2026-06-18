@@ -21,7 +21,7 @@
     "cycle": "1.0.x",
     "eyes": "0.1.x",
     "pkginfo": "0.2.x",
-    "request": "2.9.x",
+    "request": "2.88.x",
     "stack-trace": "0.0.x"
   },
   "devDependencies": {
